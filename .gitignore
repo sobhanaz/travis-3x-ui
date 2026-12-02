@@ -1,0 +1,5 @@
+# Real panel credentials live in info.php - never commit it
+info.php
+.env
+.DS_Store
+Thumbs.db
